@@ -883,6 +883,7 @@
 - [Standards](https://github.com/donBarbos/awesome-standards#readme) - Standards and proposals that define and enhance software, languages, and related technologies.
 - [Claude Code](https://github.com/hesreallyhim/awesome-claude-code#readme) - Terminal-based AI coding assistant by Anthropic.
 
+- [Dev Ideas](https://github.com/Tryboy869/awesome-dev-ideas#readme) - Structured registry for technical proof-of-concept ideas with validation workflow and community discussion.
 ## Related
 
 - [All Awesome Lists](https://github.com/topics/awesome) - All the Awesome lists on GitHub.
